@@ -1,16 +1,16 @@
 {
-  "version": "0.8.0",
-  "notes": "Windows carries forward the latest Notes and meeting updates. Android adds adjustable Notes width and wrapping in table cells while retaining the existing mobile recording and sync workflows. Linux is unchanged.\n\nThis update is for Windows x64 and Android ARM64.",
-  "pub_date": "2026-11-27T03:05:48.858867Z",
-  "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/tag/v0.8.0",
+  "version": "0.8.1",
+  "notes": "Ostraca 0.8.1 for Windows x64.",
+  "pub_date": "2026-12-03T01:52:15.723233Z",
+  "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/tag/v0.8.1",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.0/Ostraca_0.8.0_x64_Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXpFYmdibmptcjBSZkZjckRnVjIxYmpUV0Z1OG5HUU43cXBWd2loVUdUd3cyTkVtbkV3dkJQMCs4enp6QUUzazlPbEZKZUpvR2xvQjhwdEZST0xxVlIwMUcySEVVc3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzQ4NzM2CWZpbGU6T3N0cmFjYV8wLjguMF94NjRfU2V0dXAuZXhlCXZlcnNpb246MC44LjAKQnM3Q2xwN0RrUS9GdkVRZVVBRWJLN3FGdWpna2FtanNGZzUyWFl4SnMzMkp3ZlBoaEdFQU1aL3NQdXVBL3FheFE4WDIyVnFVckpOOEgvODNLVEExREE9PQo="
+      "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.1/Ostraca_0.8.1_x64_Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXpFYmdibmptcjVDL1pKUEFYYWV3emN4V2M3RkxVdDdKMVlRSGxXUVBSMjZSdmZjRTJUWURaUXh6YUE4aFZvbVQ5bExyNFRqaVpzWGxqYUNCUFkyanFPYjRoL0FkN3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYyNzIxCWZpbGU6T3N0cmFjYV8wLjguMV94NjRfU2V0dXAuZXhlCXZlcnNpb246MC44LjEKd2RZQmZWOG14NG1FNm41aDlycjZJdzYwMDdIZTR6R2pmdnl0OEhrZUNOWUNaZjN3a0MvY04yUnI4Mk9OK3Bpd3BNM0FhWWEyT1NSZGxPN05GaGxKREE9PQo="
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.0/Ostraca_0.8.0_x64_Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXpFYmdibmptcjBSZkZjckRnVjIxYmpUV0Z1OG5HUU43cXBWd2loVUdUd3cyTkVtbkV3dkJQMCs4enp6QUUzazlPbEZKZUpvR2xvQjhwdEZST0xxVlIwMUcySEVVc3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzQ4NzM2CWZpbGU6T3N0cmFjYV8wLjguMF94NjRfU2V0dXAuZXhlCXZlcnNpb246MC44LjAKQnM3Q2xwN0RrUS9GdkVRZVVBRWJLN3FGdWpna2FtanNGZzUyWFl4SnMzMkp3ZlBoaEdFQU1aL3NQdXVBL3FheFE4WDIyVnFVckpOOEgvODNLVEExREE9PQo="
+      "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.1/Ostraca_0.8.1_x64_Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXpFYmdibmptcjVDL1pKUEFYYWV3emN4V2M3RkxVdDdKMVlRSGxXUVBSMjZSdmZjRTJUWURaUXh6YUE4aFZvbVQ5bExyNFRqaVpzWGxqYUNCUFkyanFPYjRoL0FkN3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYyNzIxCWZpbGU6T3N0cmFjYV8wLjguMV94NjRfU2V0dXAuZXhlCXZlcnNpb246MC44LjEKd2RZQmZWOG14NG1FNm41aDlycjZJdzYwMDdIZTR6R2pmdnl0OEhrZUNOWUNaZjN3a0MvY04yUnI4Mk9OK3Bpd3BNM0FhWWEyT1NSZGxPN05GaGxKREE9PQo="
     }
   }
 }
