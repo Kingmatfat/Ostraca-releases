@@ -1,16 +1,16 @@
 {
-  "version": "0.8.1",
-  "notes": "Ostraca 0.8.1 for Windows x64.",
-  "pub_date": "2026-12-03T01:52:15.723233Z",
-  "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/tag/v0.8.1",
+  "version": "0.8.2",
+  "notes": "Ostraca 0.8.2 for Windows x64.",
+  "pub_date": "2026-12-06T23:51:13.199353Z",
+  "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/tag/v0.8.2",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.1/Ostraca_0.8.1_x64_Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXpFYmdibmptcjVDL1pKUEFYYWV3emN4V2M3RkxVdDdKMVlRSGxXUVBSMjZSdmZjRTJUWURaUXh6YUE4aFZvbVQ5bExyNFRqaVpzWGxqYUNCUFkyanFPYjRoL0FkN3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYyNzIxCWZpbGU6T3N0cmFjYV8wLjguMV94NjRfU2V0dXAuZXhlCXZlcnNpb246MC44LjEKd2RZQmZWOG14NG1FNm41aDlycjZJdzYwMDdIZTR6R2pmdnl0OEhrZUNOWUNaZjN3a0MvY04yUnI4Mk9OK3Bpd3BNM0FhWWEyT1NSZGxPN05GaGxKREE9PQo="
+      "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.2/Ostraca_0.8.2_x64_Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXpFYmdibmptcnkrOW9McmJtc0dPc2p4RmlkMm8xRW5wOUlyeHdRTml4OGp3clI2MEY2NG1BcHpXVTkrVGpnWGc3L0grb2k5ckdUL0Q3SWIxdjVHRzVJRHVqcjJnYXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAxMDU1CWZpbGU6T3N0cmFjYV8wLjguMl94NjRfU2V0dXAuZXhlCXZlcnNpb246MC44LjIKNmxXc2lKSXVocGxwcFpDUFpzcHBIeXJad3psYVYzMmdvQWxERDltaHlHZVZQbjhTSDFvOXdTcHNqU1dhUjQ0NEp4bXFnUGVTY3RRNVVKQTk2WDBDQ2c9PQo="
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.1/Ostraca_0.8.1_x64_Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXpFYmdibmptcjVDL1pKUEFYYWV3emN4V2M3RkxVdDdKMVlRSGxXUVBSMjZSdmZjRTJUWURaUXh6YUE4aFZvbVQ5bExyNFRqaVpzWGxqYUNCUFkyanFPYjRoL0FkN3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYyNzIxCWZpbGU6T3N0cmFjYV8wLjguMV94NjRfU2V0dXAuZXhlCXZlcnNpb246MC44LjEKd2RZQmZWOG14NG1FNm41aDlycjZJdzYwMDdIZTR6R2pmdnl0OEhrZUNOWUNaZjN3a0MvY04yUnI4Mk9OK3Bpd3BNM0FhWWEyT1NSZGxPN05GaGxKREE9PQo="
+      "url": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.2/Ostraca_0.8.2_x64_Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXpFYmdibmptcnkrOW9McmJtc0dPc2p4RmlkMm8xRW5wOUlyeHdRTml4OGp3clI2MEY2NG1BcHpXVTkrVGpnWGc3L0grb2k5ckdUL0Q3SWIxdjVHRzVJRHVqcjJnYXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAxMDU1CWZpbGU6T3N0cmFjYV8wLjguMl94NjRfU2V0dXAuZXhlCXZlcnNpb246MC44LjIKNmxXc2lKSXVocGxwcFpDUFpzcHBIeXJad3psYVYzMmdvQWxERDltaHlHZVZQbjhTSDFvOXdTcHNqU1dhUjQ0NEp4bXFnUGVTY3RRNVVKQTk2WDBDQ2c9PQo="
     }
   }
 }
