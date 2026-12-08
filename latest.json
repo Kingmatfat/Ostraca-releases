@@ -1,10 +1,10 @@
 {
   "packageId": "com.mat.ostraca",
   "abi": "arm64-v8a",
-  "version": "0.8.4",
-  "versionCode": 8004,
-  "apk": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.4/Ostraca_0.8.4_arm64.apk",
-  "sha256": "beb656b22fbdbc0d0f4167088f64f33a680c89915f1dddc3a275d96005d7ef0e",
-  "size": 10964344,
-  "notes": "Android ARM64: recording now uses a native microphone foreground service, with a Stop action in the recording notification."
+  "version": "0.8.5",
+  "versionCode": 8005,
+  "apk": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.5/Ostraca_0.8.5_arm64.apk",
+  "sha256": "9c9034d785ec0636b5403e431540d9cf741405974940033e715eb2da4129658f",
+  "size": 11177336,
+  "notes": "Ostraca 0.8.5 for Windows x64 and Android ARM64."
 }
