@@ -1,10 +1,10 @@
 {
   "packageId": "com.mat.ostraca",
   "abi": "arm64-v8a",
-  "version": "0.8.5",
-  "versionCode": 8005,
-  "apk": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.5/Ostraca_0.8.5_arm64.apk",
-  "sha256": "9c9034d785ec0636b5403e431540d9cf741405974940033e715eb2da4129658f",
-  "size": 11177336,
-  "notes": "Ostraca 0.8.5 for Windows x64 and Android ARM64."
+  "version": "0.8.6",
+  "versionCode": 8006,
+  "apk": "https://github.com/Kingmatfat/Ostraca-releases/releases/download/v0.8.6/Ostraca_0.8.6_arm64.apk",
+  "sha256": "73d60c8cf50959a3db7c2191c7894417ed444ab7bf1ba4b3439e302feb6e6b7c",
+  "size": 11382217,
+  "notes": "Ostraca 0.8.6: recorder recovery, transcript improvements, AI summaries and security updates."
 }
